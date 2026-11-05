@@ -69,7 +69,11 @@ The original Figma files contain student information and must remain private: do
 
 `scripts/verify-election-assets.mjs` checks all seven reviewed file hashes and rejects unreviewed election files, private source paths and symbolic links in `public/` and `dist/`. It runs automatically in `npm run build`, or manually with `node scripts/verify-election-assets.mjs`. When updating an image, complete visual, redaction, metadata, frame/alpha and build-output checks before changing its approved hash. A matching hash protects a reviewed export; it does not replace privacy review. See the [release checklist](docs/release-checklist.md) for decisions, verification limits and existing hosted exposure.
 
-Botlog showcases the Discord bot/backend only. Its existing image shows Discord command responses; the unfinished dashboard is excluded from public descriptions and technologies. Earnings Tracker targets .NET 10 (`net10.0-windows`) with WPF, EF Core and SQLite, and links to source without claiming a public installer. Its additional screenshots are owner-approved, nonblocking deferred work for the initial release; retain the text-first card without placeholders.
+Botlog showcases the Discord bot/backend only. Its existing image shows Discord command responses; the unfinished dashboard is excluded from public descriptions and technologies. Earnings Tracker targets .NET 10 (`net10.0-windows`) with WPF, EF Core and SQLite, and links to source without claiming a public installer.
+
+Earnings Tracker shows its dashboard, session history, and statistics with sample data. The dashboard leads the card; all three views are available in Details.
+
+Snapicorn includes four-photo capture, frame/sticker editing, PNG export, supported device sharing, and an IndexedDB gallery. Its editor, capture-review, and gallery screenshots use sample unicorn images. The gallery saves finished strips only in the current browser and does not sync across devices.
 
 Descriptions were checked against the original portfolio, supplied background/résumé, and available project documentation. See [the audit and verification record](docs/portfolio-audit.md) for sources and limits. Recheck implementation status before advertising planned features or public releases.
 

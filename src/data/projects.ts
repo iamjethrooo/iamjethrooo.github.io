@@ -79,7 +79,30 @@ export const projects: Project[] = [
       "SQLite"
     ],
     "link": "https://github.com/iamjethrooo/earnings-tracker",
-    "images": [],
+    "images": [
+      {
+        "src": "/projects/earnings-tracker-1.webp",
+        "alt": "Earnings Tracker dashboard showing earnings trends, verification status, recent sessions, and top games with synthetic data",
+        "caption": "Dashboard with synthetic demo sessions and payouts",
+        "width": 1600,
+        "height": 900,
+        "thumbnail": "/projects/earnings-tracker-1-thumb.webp"
+      },
+      {
+        "src": "/projects/earnings-tracker-2.webp",
+        "alt": "Earnings Tracker session history with game filters, durations, earnings, and verification status for synthetic records",
+        "caption": "Session history with synthetic demo records",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "src": "/projects/earnings-tracker-3.webp",
+        "alt": "Earnings Tracker statistics showing earnings over time, earnings by game, and game cap utilization with synthetic data",
+        "caption": "Statistics with synthetic demo records",
+        "width": 1600,
+        "height": 900
+      }
+    ],
     "details": [
       "Session and payout records support reconciliation and an audit trail of adjustments.",
       "EF Core migrations and isolated xUnit tests cover accounting, imports, reconciliation, and audit history.",
@@ -136,23 +159,46 @@ export const projects: Project[] = [
   {
     "slug": "snapicorn",
     "title": "Snapicorn",
-    "category": "Browser-based photobooth",
-    "description": "A photobooth that captures photos and shows a live camera preview directly in the browser.",
-    "focus": "Implemented the client-side capture and event-style photo flow with vanilla JavaScript, HTML, and CSS.",
+    "category": "Browser photobooth & photo editor",
+    "description": "A browser photobooth for capturing four-photo strips, decorating them with frames and pixel stickers, and downloading or sharing the finished PNG.",
+    "focus": "Built with vanilla JavaScript, Canvas, and IndexedDB for photo composition, interactive sticker editing, and a browser-local gallery.",
     "stack": [
       "JavaScript",
       "HTML",
-      "CSS"
+      "CSS",
+      "Canvas API",
+      "IndexedDB"
     ],
     "link": "https://github.com/snapicorn/snapicorn.github.io",
     "demo": "https://snapicorn.github.io/",
+    "details": [
+      "Four-photo capture includes countdown, retake, and restart controls.",
+      "Pixel stickers support positioning, resizing, rotation, and undo/redo.",
+      "Canvas composition powers preview and PNG export, with device sharing where supported.",
+      "IndexedDB stores finished strips in the current browser; saved strips do not sync across devices and browser cleanup can remove them."
+    ],
     "images": [
       {
         "src": "/projects/snapicorn-1.webp",
-        "alt": "Snapicorn browser photobooth interface",
+        "alt": "Snapicorn editor with a Purple frame and pixel sticker around four synthetic unicorn images",
+        "caption": "Photo-strip editor with synthetic sample images",
         "width": 1600,
-        "height": 797,
+        "height": 1000,
         "thumbnail": "/projects/snapicorn-1-thumb.webp"
+      },
+      {
+        "src": "/projects/snapicorn-2.webp",
+        "alt": "Snapicorn capture review with four synthetic unicorn images and individual retake controls",
+        "caption": "Capture review with synthetic sample images",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "/projects/snapicorn-3.webp",
+        "alt": "Snapicorn browser-local gallery with a saved strip of synthetic unicorn images",
+        "caption": "Browser-local gallery with a synthetic sample strip",
+        "width": 1600,
+        "height": 1000
       }
     ]
   },
